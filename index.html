@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="서울 전역 방문 반려견 교육과 강아지·고양이 펫시팅. 혼내지 않는 긍정강화 방식.">
+<title>박여름 수업 신청</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121416);--ink:light-dark(#161616,#ecebe8);--mute:light-dark(#62625f,#a9a8a3);
+--pool:light-dark(#f2f8ff,#161d2a);--line:light-dark(#dcdcd8,#2c2f31);--sky:light-dark(#d6ebff,#24365a);--deep:light-dark(#2f5fd0,#8fb2ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;margin:0;word-break:keep-all}
+h1,h2,h3{font-weight:700;line-height:1.25;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:.4em}
+h3{font-size:19px}
+p{margin:.35em 0}a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1040px;margin:0 auto}
+.lead{color:var(--mute);max-width:56ch;margin-bottom:30px}
+.pool{background:var(--pool)}
+.mark{background:linear-gradient(transparent 52%,var(--sky) 52%);box-shadow:inset 0 -4px 0 var(--deep)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;font-weight:700;text-decoration:none;background:var(--deep);color:light-dark(#fff,#10131c);border-radius:4px}
+.btn.line{background:transparent;color:var(--deep);border:1.5px solid var(--deep)}
+.btn:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(32px,4.6vw,52px)}
+.hero .sub{color:var(--mute);font-size:18px;margin:18px 0 28px;max-width:30ch}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.area{font-size:14px;color:var(--deep);font-weight:500;margin-top:22px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero img{aspect-ratio:4/3;order:-1}}
+
+.list{border-top:1px solid var(--ink)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;gap:10px 32px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.item .tag{font-size:13px;color:var(--deep);font-weight:700}
+.item p{color:var(--mute);margin:0}
+.item a{font-weight:700;color:var(--deep);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.item a::after{content:" →"}
+@media(max-width:760px){.item{grid-template-columns:1fr}}
+
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:f}
+.flow div{counter-increment:f;border-top:3px solid var(--deep);padding-top:14px}
+.flow div::before{content:counter(f);display:block;font-size:28px;font-weight:700;color:var(--deep);line-height:1.2;margin-bottom:6px}
+.flow p{color:var(--mute);font-size:15px;margin:0}
+@media(max-width:760px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.review{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.review img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+blockquote{margin:0;font-size:clamp(20px,2.4vw,26px);font-weight:500;line-height:1.55}
+blockquote footer{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:760px){.review{grid-template-columns:1fr}}
+
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--ink)}
+summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:700;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--deep);font-size:22px;line-height:1}
+details[open] summary::after{content:"−"}
+summary:focus-visible{outline:2px solid var(--deep);outline-offset:2px}
+details p{color:var(--mute);margin:0 0 18px}
+
+.end{background:#2f5fd0;color:#fff;text-align:center}
+.end .btn{background:#fff;color:#2f5fd0}
+.end .btn.line{background:transparent;color:#fff;border-color:#fff}
+.end .btns{justify-content:center;margin-top:24px}
+.end p{opacity:.9}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;text-align:left;margin:28px auto 4px;max-width:900px}
+.steps3 div{border-top:2px solid rgba(255,255,255,.6);padding-top:12px}
+.steps3 b{font-size:26px;display:block;line-height:1.2}
+.steps3 p{font-size:15px;margin:4px 0 0}
+@media(max-width:760px){.steps3{grid-template-columns:1fr}}
+.foot{font-size:13px;color:var(--mute);text-align:center;padding-block:24px}
+</style>
+</head>
+<body>
+
+
+<section class="band"><div class="in hero">
+<div>
+<h1>우리 아이에게 맞춘<br><span class="mark">방문 수업과 돌봄</span></h1>
+<p class="sub">혼내지 않는 긍정강화 방식으로, 보호자님과 함께 연습해요.</p>
+<div class="btns"><a class="btn" href="#book">신청 방법 보기</a><a class="btn line" href="#list">수업 둘러보기</a></div>
+<p class="area">서울 전역 방문 · 타 지역 협의 · 평일 위주</p>
+</div>
+<img src="img/walk.jpg" alt="공원 데크길에 노란 리드줄을 하고 앉아 있는 흰 스피츠">
+</div></section>
+
+<section class="band pool" id="list"><div class="in">
+<h2>이런 수업을 해요</h2>
+<p class="lead">첫 방문부터 교육비가 있어요. 금액은 아이 상황과 회차에 따라 메일로 먼저 안내드려요.</p>
+<div class="list">
+<div class="item"><div><div class="tag">강아지</div><h3>1:1 방문교육</h3></div><p>퍼피 사회화, 생활 매너, 짖음·입질·산책 고민. 원인부터 살피고 보호자님이 직접 해 보며 익혀요.</p><a href="#book">신청</a></div>
+<div class="item"><div><div class="tag">강아지 · 소그룹</div><h3>공원 산책 클래스</h3></div><p>보라매공원에서 최대 3팀이 함께. 리드줄 다루기, 다른 개와 거리 두기, 산책 중 집중 연습.</p><a href="#book">신청</a></div>
+<div class="item"><div><div class="tag">강아지 · 고양이</div><h3>방문 펫시팅</h3></div><p>밥과 물, 화장실·배변 정리, 아이 성향에 맞춘 놀이. 방문할 때마다 사진으로 소식을 전해요.</p><a href="#book">신청</a></div>
+<div class="item"><div><div class="tag">강아지</div><h3>교감 놀이 · 피트니스</h3></div><p>균형 도구와 노즈워크로 몸과 마음을 함께 써요. 노령견, 겁 많은 아이에게도 맞춰 진행해요.</p><a href="#book">신청</a></div>
+</div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>처음 만나면 이렇게 진행해요</h2>
+<div class="flow" style="margin-top:28px">
+<div><h3>질문지와 상담</h3><p>질문지로 생활 습관과 고민을 먼저 듣고, 첫 방문에서 자세히 상담해요.</p></div>
+<div><h3>천천히 인사</h3><p>아이가 편할 때까지 거리를 두고 다가가요.</p></div>
+<div><h3>함께 연습</h3><p>강압 없이, 보호자님이 직접 해 보며 익혀요.</p></div>
+<div><h3>과제와 피드백</h3><p>집에서 할 짧은 과제를 드리고, 이후 질문에 답해요.</p></div>
+</div>
+</div></section>
+
+<section class="band pool"><div class="in review">
+<img src="img/withwinter.jpg" style="aspect-ratio:4/5;object-position:center 30%" alt="흰 셔츠를 입은 강사가 흰 스피츠를 무릎에 안고 앉아 웃는 모습">
+<div>
+<blockquote>"너무 감사히 잘 봐주셔서 마음 편히 약속 갔어요."<footer>방문 펫시팅 보호자님 · 숨고 결제인증 리뷰</footer></blockquote>
+<p style="margin-top:22px;color:var(--mute)">긍정강화 교육(KPA), Fear Free, 수중운동·재활 과정을 공부했어요.</p>
+</div>
+</div></section>
+
+<section class="band"><div class="in" style="max-width:760px">
+<h2>자주 묻는 질문</h2>
+<details><summary>어느 지역까지 오시나요?</summary><p>서울 전역으로 방문해요. 서울 밖은 거리와 일정을 보고 협의해요.</p></details>
+<details><summary>낯가림이 심하거나 예민한 아이도 괜찮나요?</summary><p>네. 첫 만남에서는 억지로 만지지 않고, 아이가 먼저 다가올 때까지 기다려요.</p></details>
+<details><summary>고양이도 돌봐 주시나요?</summary><p>네, 고양이 방문 돌봄도 해요. 밥과 물, 화장실 청소, 놀이를 아이 성향에 맞춰 진행해요.</p></details>
+<details><summary>첫 상담은 무료인가요?</summary><p>첫 방문은 상담과 교육을 함께 진행하는 1회 수업이라 교육비가 있어요. 방문 전 짧은 질문은 메일로 편하게 보내 주세요.</p></details>
+<details><summary>수업은 몇 번 받아야 하나요?</summary><p>고민에 따라 달라요. 첫 상담에서 아이 상태를 보고 필요한 회차를 함께 정해요.</p></details>
+</div></section>
+
+<section class="band end" id="book"><div class="in">
+<h2>신청은 이렇게 해요</h2>
+<div class="steps3">
+<div><b>1</b><h3>질문지 작성</h3><p>아이 정보와 고민을 남겨 주세요. 교육은 방문교육 질문지, 펫시팅은 펫시팅 질문지예요.</p></div>
+<div><b>2</b><h3>날짜 예약</h3><p>화·수·금·토 중 비어 있는 시간을 고르면 바로 예약돼요.</p></div>
+<div><b>3</b><h3>비용 안내 후 방문</h3><p>질문지를 보고 금액을 메일로 안내드려요. 첫 방문부터 교육비가 있어요.</p></div>
+</div>
+<div class="btns"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScLT9rjEEe3O5lZJiBKIkOE3aFke_ZQ7n3YrWlYjPjpaa2oXA/viewform">방문교육 질문지</a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfdPEqkIq1khJN8-hWJ5azrXzFz9RbltUVby3qE88dVTYAFWw/viewform">펫시팅 질문지</a><a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2smdB2GqRFL26ciHqyrQOYTlUi3bO4XG8Ti1eFlPXILkNLtO-XSmdqLXaoxQYz8v0r7Ts1iRkV">날짜 예약하기</a></div>
+<p style="font-size:14px;margin-top:16px">궁금한 점은 메일로 편하게 물어보세요 · yourm12329@gmail.com</p>
+</div></section>
+
+<div class="foot">© 박여름 · 긍정강화 반려견 교육</div>
+
+</body>
+</html>
