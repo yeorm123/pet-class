@@ -36,12 +36,13 @@ p{margin:.35em 0}a{color:inherit}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.hero img{aspect-ratio:4/3;order:-1}}
 
 .list{border-top:1px solid var(--ink)}
-.item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;gap:10px 32px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) 116px;gap:10px 32px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
 .item .tag{font-size:13px;color:var(--deep);font-weight:700}
 .item p{color:var(--mute);margin:0}
 .item a{font-weight:700;color:var(--deep);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
-.item a::after{content:" →"}
-@media(max-width:760px){.item{grid-template-columns:1fr}}
+.item a{justify-self:end}
+.item a::after{content:"→";margin-left:4px}
+@media(max-width:760px){.item{grid-template-columns:1fr}.item a{justify-self:start}}
 
 .flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:f}
 .flow div{counter-increment:f;border-top:3px solid var(--deep);padding-top:14px}
@@ -92,11 +93,11 @@ details p{color:var(--mute);margin:0 0 18px}
 
 <section class="band pool" id="list"><div class="in">
 <h2>이런 수업을 해요</h2>
-<p class="lead">첫 방문부터 교육비가 있어요. 금액은 아이 상황과 회차에 따라 메일로 먼저 안내드려요.</p>
+<p class="lead">방문교육은 첫 방문부터 교육비가 있어요. 금액은 아이 상황과 회차에 따라 메일로 먼저 안내드려요.</p>
 <div class="list">
 <div class="item"><div><div class="tag">강아지</div><h3>1:1 방문교육</h3></div><p>퍼피 사회화, 생활 매너, 짖음·입질·산책 고민. 원인부터 살피고 보호자님이 직접 해 보며 익혀요.</p><a href="#book">신청</a></div>
-<div class="item"><div><div class="tag">강아지 · 소그룹</div><h3>공원 산책 클래스</h3></div><p>보라매공원에서 최대 3팀이 함께. 리드줄 다루기, 다른 개와 거리 두기, 산책 중 집중 연습.</p><a href="#book">신청</a></div>
-<div class="item"><div><div class="tag">강아지 · 고양이</div><h3>방문 펫시팅</h3></div><p>밥과 물, 화장실·배변 정리, 아이 성향에 맞춘 놀이. 방문할 때마다 사진으로 소식을 전해요.</p><a href="#book">신청</a></div>
+<div class="item"><div><div class="tag">강아지 · 소그룹</div><h3>공원 산책 클래스</h3></div><p>보라매공원에서 최대 3팀이 함께. 리드줄 다루기, 다른 개와 거리 두기, 산책 중 집중 연습.<br><b style="color:var(--ink)">1월 매주 목요일 오후 2시 (60분)</b></p><a href="https://www.frip.co.kr/products/194295">프립에서 신청</a></div>
+<div class="item"><div><div class="tag">강아지 · 고양이</div><h3>방문 펫시팅</h3></div><p>밥과 물, 화장실·배변 정리, 아이 성향에 맞춘 놀이. 방문할 때마다 사진으로 소식을 전해요.<br><b style="color:var(--ink)">30분 2만원 · 1시간 3만원</b></p><a href="#book">신청</a></div>
 <div class="item"><div><div class="tag">강아지</div><h3>교감 놀이 · 피트니스</h3></div><p>균형 도구와 노즈워크로 몸과 마음을 함께 써요. 노령견, 겁 많은 아이에게도 맞춰 진행해요.</p><a href="#book">신청</a></div>
 </div>
 </div></section>
@@ -133,7 +134,7 @@ details p{color:var(--mute);margin:0 0 18px}
 <div class="steps3">
 <div><b>1</b><h3>질문지 작성</h3><p>아이 정보와 고민을 남겨 주세요. 교육은 방문교육 질문지, 펫시팅은 펫시팅 질문지예요.</p></div>
 <div><b>2</b><h3>날짜 예약</h3><p>화·수·금·토 중 비어 있는 시간을 고르면 바로 예약돼요.</p></div>
-<div><b>3</b><h3>비용 안내 후 방문</h3><p>질문지를 보고 금액을 메일로 안내드려요. 첫 방문부터 교육비가 있어요.</p></div>
+<div><b>3</b><h3>비용 안내 후 방문</h3><p>방문교육 금액은 질문지를 보고 메일로 안내드려요. 펫시팅은 30분 2만원, 1시간 3만원이에요.</p></div>
 </div>
 <div class="btns"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScLT9rjEEe3O5lZJiBKIkOE3aFke_ZQ7n3YrWlYjPjpaa2oXA/viewform">방문교육 질문지</a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfdPEqkIq1khJN8-hWJ5azrXzFz9RbltUVby3qE88dVTYAFWw/viewform">펫시팅 질문지</a><a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2smdB2GqRFL26ciHqyrQOYTlUi3bO4XG8Ti1eFlPXILkNLtO-XSmdqLXaoxQYz8v0r7Ts1iRkV">날짜 예약하기</a></div>
 <p style="font-size:14px;margin-top:16px">궁금한 점은 메일로 편하게 물어보세요 · yourm12329@gmail.com</p>
